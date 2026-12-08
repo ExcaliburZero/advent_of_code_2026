@@ -1,4 +1,4 @@
-use advent_of_code_2026::{day::Day, day01::Day01};
+use advent_of_code_2026::{day::Day, day01::Day01, day02::Day02};
 use clap::Parser;
 
 #[derive(Debug, Parser)]
@@ -23,5 +23,5 @@ fn main() {
 }
 
 fn get_days() -> Vec<Box<dyn Day>> {
-    vec![Box::new(Day01 {})]
+    vec![Box::new(Day01 {}), Box::new(Day02 {})]
 }
